@@ -148,7 +148,8 @@ footer a { color: #e8dcbc; } footer a:hover { color: #f3c069; }
 @media (max-width: 480px) {
   .kapak { height: clamp(690px, 100svh, 1100px); }
   .soyle { padding-top: 6.7rem; }
-  .kapak h1 { font-size: min(3.2rem, 14.2vw); }
+  .kapak h1 { font-size: min(3.2rem, 11vw); white-space: nowrap; }
+  .ust a { font-size: 1.9rem; }
 }
 
 /* Hareket: kapı bir kez açılır; gerisi kaydırmaya ve dokunuşa cevap verir */
@@ -176,3 +177,9 @@ footer a { color: #e8dcbc; } footer a:hover { color: #f3c069; }
 @keyframes cekil { to { opacity: 0; transform: translateY(5rem); } }
 @keyframes kon { from { rotate: calc(var(--e) * 5); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* rehber dizini */
+.konular { list-style: none; padding: 0; }
+.konular li { margin: 0 0 1em; scroll-margin-top: 1rem; }
+.konular a { font-size: 1.15em; font-weight: 600; }
+.konular p { margin: .1em 0 0; color: var(--soluk); }

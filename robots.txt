@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /entellektuel-rehber.md
 
 Sitemap: https://mehmetzekigurkan.com/sitemap.xml
