@@ -141,7 +141,7 @@ Edith Hamilton – *Mitoloji* • Joseph Campbell – *Kahramanın Yolculuğu*, 
 Tora • İncil (Yeni Ahit) • Kur'an • Upanişadlar • Bhagavad Gita • Dhammapada • Mevlana (*Mesnevi*) • Karen Armstrong (*Tanrı'nın Tarihi*) • Mircea Eliade
 
 **🔥 Sohbet Kozu:**
-- Hristiyanlığı pratikte kuran kişi İsa'yı hayatında hiç görmemiş olan Pavlus'tur; Yeni Ahit'in yarısı onun mektuplarıdır.
+- Hristiyanlığı pratikte kuran kişi İsa'yı hayatında hiç görmemiş olan Pavlus'tur; Yeni Ahit'teki 27 kitabın 13'ü geleneksel olarak ona atfedilir.
 - Budizm'de ibadet edilecek bir tanrı yoktur; Buda "tanrı" değil "uyanmış kişi" demektir.
 - "Cennet" Arapçada bahçe, "cehennem" ise Kudüs'teki Gehenna Vadisi'nden gelir — antik dönemde çöplerin yakıldığı, kükürt kokulu bir yer.
 - "Assassin/suikastçı" kelimesi, Alamut Kalesi'nin lideri Hasan Sabbah'ın fedaileri "Haşhaşin" ile ilişkilendirilir (tarihsel detayları tartışmalıdır ama etimoloji böyle anlatılır).
@@ -196,9 +196,9 @@ Jared Diamond – *Tüfek, Mikrop ve Çelik* • Yuval Noah Harari – *Sapiens*
 - **Truva:** Heinrich Schliemann'ın 1870'lerdeki kazıları (ve tahribatı)
 - **Pompei ve Herculaneum (MS 79):** Vezüv'ün küle gömdüğü Roma şehirleri — günlük hayatın "zaman kapsülü"
 - **Ötzi (1991):** Alplerde bulunan 5.300 yıllık buz mumyası; dövmeleri, bakır baltası, son yemeği
-- **Tutankamon'un mezarı (1922, Howard Carter):** Neredeyse hiç soyulmamış tek firavun mezarı
+- **Tutankamon'un mezarı (1922, Howard Carter):** Hazinesi büyük ölçüde yerinde bulunan en ünlü firavun mezarı; antik çağda soyguncular girmiş ama çoğunu bırakmıştı
 - **Terracotta Ordu (1974):** Çin'in ilk imparatoru Qin Shi Huang'ın 8.000 askerlik kil ordusu; kuyu kazan köylüler buldu
-- **Ölü Deniz Parşömenleri (1947):** Bilinen en eski İbrani İncil metinleri
+- **Ölü Deniz Parşömenleri (1947):** İbranice Kutsal Kitap'ın bilinen en eski el yazmalarını içerir (daha eski Ketef Hinnom gümüş rulolarında yalnız kısa parçalar var)
 - **Temel yöntemler:** Stratigrafi (tabaka tabaka tarihleme), karbon-14, dendrokronoloji (ağaç halkaları)
 - **Tartışmalar:** Elgin Mermerleri / Rosetta Taşı gibi eserlerin iadesi meselesi, eser kaçakçılığı
 
@@ -290,7 +290,7 @@ Bertrand Russell – *Batı Felsefesi Tarihi* • Nigel Warburton – *Felsefeni
 - **Bertrand Russell (1872–1970):** Mantık, nükleer karşıtlığı, keskin mizah
 - **Wittgenstein (1889–1951):** Dil felsefesi; dil oyunları
 - **Sartre (1905–1980):** Nobel'i reddeden varoluşçu; "insan özgür olmaya mahkûmdur"
-- **Camus (1913–1960):** Absürdizm; "intihar mı, kahve mi?" — hayatın anlamı sorusu
+- **Camus (1913–1960):** Absürdizm; *Sisifos Söyleni*'nde felsefenin asıl sorusunun hayatın yaşanmaya değip değmediği olduğunu söyler
 - **Hannah Arendt (1906–1975):** "Kötülüğün sıradanlığı" (Eichmann davası üzerine)
 - **Simone de Beauvoir (1908–1986):** "Kadın doğulmaz, kadın olunur"; feminizmin felsefi temeli
 - **Foucault (1926–1984):** İktidar her yerdedir; hapishane, hastane, okul analizleri
@@ -348,20 +348,20 @@ Aristoteles – *Retorik* • Robert Cialdini – *İknanın Psikolojisi* • Ja
 - **Anlam kayması:** Kelimeler zamanla anlam değiştirir (Türkçe "uyduruk" eskiden "yapay/yapma" demekti)
 - **Folk etimoloji:** Halkın yabancı kelimeyi tanıdık sese benzetmesi
 - **Eponimler:** İnsan adından doğan kelimeler (silüet, sadist, makyavelist)
-- **Çeviri ve icat:** Türkçe "bilgisayar" (1960'larda türetildi), "okul" (école'den), "köşk" (Farsça)
+- **Çeviri ve icat:** Türkçe "bilgisayar" (1960'larda türetildi), "okul" ("oku-" kökünden türetildi; Fransızca école'e benzerliği de seçilmesinde etkili sayılır), "köşk" (Farsça)
 
 **Bilinmesi gereken örnek aileler:**
 - *Baba:* pater (Lat) → padre, père, vater (Alm), father (İng) — hep aynı ata
 - *Yıldız:* aster/stella/stern/estar → astronomi, astronot, asterisk
 - *Para:* Latince "pecunia" ← "pecus" (sığır) — para birimi olarak hayvan
 - *Maaş/salary:* Latince "salarium" ← tuz (sal) ödeneği
-- *Kâğıt/paper:* papirüsten; "kitap" ise Arapça k-t-b (yazmak) kökünden
+- İngilizce *paper* papirüsten gelir; bizim "kâğıt" ise Farsçadan; "kitap" ise Arapça k-t-b (yazmak) kökünden
 
 **🔥 Sohbet Kozu:**
 - "Musibet" Arapçada aslında "isabet eden" demektir; "musibet" = "isabet" ile aynı kök. İsabet eden şey neden kötü oldu? Çünkü "hakkına isabet eden bela" anlamına kaydı.
 - "Silüet" kelimesi, 18. yy Fransız maliye bakanı Étienne de Silhouette'den gelir; kemer sıkma politikaları yüzünden "ucuz portre"ye onun adı verildi.
 - "Sadist" Sade Markisi'nden, "mazoşist" yazar Leopold von Sacher-Masoch'tan — iki edebiyatçının adı psikoloji terimi oldu.
-- Türkçede "testi" ile "test" aynı kökten: Latince *testa* (pişmiş toprak parçası/kafatası); maden eritme kabı "test"ten laboratuvar "testi"ne uzanır.
+- "Test" kelimesi maden denemekte kullanılan küçük kaptan gelir: değerli metali sınadıkları toprak kabın adı, zamanla sınamanın kendisi oldu.
 - "Robot" kelimesi 1920'de Çek yazar Karel Čapek'in *R.U.R.* oyununda icat edildi; Çekçe "robota" = angarya/zorla çalışma.
 - İngilizce "avocado" Aztekçe *āhuacatl*'dan gelir ve kelimenin ilk anlamı "testis"tir (şekil benzerliği).
 
@@ -461,7 +461,7 @@ J.B. Rhine • William James (SPR üyesi filozof!) • Arthur Conan Doyle (ruhç
 **🔥 Sohbet Kozu:**
 - *Sherlock Holmes*'un yazarı Arthur Conan Doyle, oğlunun ölümünden sonra ruhçuluğa (spiritüalizme) öylesine inandı ki, sahte medyumları ifşa eden Houdini ile dostlukları bu yüzden bitti.
 - CIA'in Stargate dosyaları 1995'te kamuya açıldı: 20 yıl boyunca "uzaktan görüş" deneylerine milyonlarca dolar harcandı. Kapatma gerekçesi: sonuçlar istihbarat için kullanılamayacak kadar güvenilmezdi. (Bkz. Bölüm 31)
-- James Randi, paranormal iddiasını kontrollü koşullarda kanıtlayana 1 milyon dolar ödül vaat etti; 1964'ten vakfın kapanışına dek ödülü kimse kazanamadı.
+- James Randi, paranormal iddiasını kontrollü koşullarda kanıtlayana ödül vaat etti: 1964'te küçük bir miktarla başladı, 1990'larda vakfıyla 1 milyon dolara çıktı. Ödülü kimse kazanamadı.
 - "Altıncı his" deneyimlerinin çoğu, beynin örüntü tamamlama ve hatırlama yanlılığıyla açıklanır: tutan rüyaları hatırlarız, tutmayan binlercesini unuturuz (seçici bellek).
 - Durham/Duke'daki Rhine deneylerinde "istatistiksel anlamlı" çıkan bazı sonuçlar, daha sıkı kontrollerle ortadan kayboldu — parapsikolojinin bilim tarihine en büyük katkısı, aslında deney tasarımı ve istatistik derslerinde "nasıl yanılınır" örneği olmasıdır.
 
@@ -482,7 +482,7 @@ Carl Sagan – *Şeytanın Uğradığı Dünya* (şüpheci düşünce klasiği) 
 - **Tarih öncesi:** Paleolitik (avcılık-toplayıcılık) → Neolitik Devrim (~MÖ 10.000: tarım, yerleşiklik) → Bronz Çağı → Demir Çağı
 - **Antik Çağ (MÖ 3000–MS 500):** Sümer/Mısır/Yunan/Roma; 476 Batı Roma'nın çöküşü
 - **Orta Çağ (500–1453):** İslam'ın doğuşu ve Altın Çağ; feodalizm; Haçlı Seferleri (1096–1291); Karaların Veba'sı (1347–51); Cengiz Han imparatorluğu; 1453 İstanbul'un fethi
-- **Yeni Çağ (1453–1789):** Coğrafi keşifler (1492 Amerika, 1498 Ümit Burnu); Rönesans; Reform (1517); matbaa (Gutenberg ~1450); Aydınlanma (18. yy); Sanayi Devrimi (~1760)
+- **Yeni Çağ (1453–1789):** Coğrafi keşifler (1492 Amerika, 1488 Ümit Burnu, 1498 Hindistan deniz yolu); Rönesans; Reform (1517); matbaa (Gutenberg ~1450); Aydınlanma (18. yy); Sanayi Devrimi (~1760)
 - **Yakın Çağ (1789– ):** Fransız Devrimi (1789); Napolyon; ulus devletler; 1848 devrimleri; I. Dünya Savaşı (1914–18); Rus Devrimi (1917); II. Dünya Savaşı (1939–45); Soğuk Savaş (1947–91); dijital çağ
 - **Tarih yazımı yaklaşımları:** "Büyük adam" tarihi vs. Annales Okulu (uzun dönem yapılar — Braudel); mikrotarih; aşağıdan tarih
 - **Türk tarihi omurgası:** Göktürkler → Uygurlar → Karahanlılar/Gazneliler → Selçuklu (1071 Malazgirt) → Anadolu beylikleri → Osmanlı (1299–1922) → Millî Mücadele (1919–23) → Cumhuriyet (1923)
@@ -540,7 +540,7 @@ Eric Hobsbawm – *Kısa 20. Yüzyıl* • İlber Ortaylı'nın tarih kitapları
 
 **🔥 Sohbet Kozu:**
 - Fransız Devrimi'nde sağcı-solcu ayrımı, mecliste kralcıların sağda, cumhuriyetçilerin solda oturmasından gelir — bugünkü bütün siyasi dilimiz bir oturma düzeninin mirası.
-- I. Dünya Savaşı'nı başlatan suikast neredeyse başarısız oluyordu: Sırp suikastçi Princip, ilk denemeden sonra moral bozukluğuyla sandviç almaya gittiği kafede, yanlış sokağa sapan arşidükün arabasının önüne tesadüfen çıktı.
+- I. Dünya Savaşı'nı başlatan suikast neredeyse başarısız oluyordu: sabahki bomba hedefi ıskaladı. Sonra arşidükün şoförü yanlış sokağa saptı ve araba, orada duran Princip'in önünde durdu. (Princip'in sandviç almaya gittiği hikâyesi sonradan uydurulmuş bir efsanedir.)
 - 1929 krizinde borsacıların pencereden atladığı efsanesi abartıdır; ama krizin gerçek etkisi çok daha derindi: Almanya'da hiperenflasyon anısı + işsizlik = Hitler'e giden yol.
 - Magna Carta aslında krala karşı halkı değil baronları koruyordu; sonradan "özgürlüklerin anası" olarak yeniden yorumlandı — tarihte anlam sonradan yazılır.
 - 1969'da insanlık hem Ay'a çıktı hem interneti başlattı; bazı tarihçiler "gelecekte 1969, 20. yüzyılın en önemli yılı sayılacak" der.
@@ -574,7 +574,7 @@ Sun Tzu • Clausewitz • Hannibal • Cengiz Han • Napolyon (Waterloo 1815) 
 - Waterloo'da Napolyon'u yenen asıl şey çamur ve saatlerdi: Yağmur topçusunu geciktirdi, Prus ordusu son anda yetişti. "Waterloo'sunu yaşamak" deyimi buradan.
 - Vietnam'da ABD her büyük muharebeyi kazandı ama savaşı kaybetti — strateji derslerinde "taktik zafer, stratejik yenilgi"nin klasik örneği.
 - I. Dünya Savaşı'nda 1914 Noel'inde İngiliz ve Alman askerleri siperlerden çıkıp tarafsız bölgede futbol oynadı; komutanlar ertesi yıl bunu yasakladı.
-- Stalingrad'da bir Sovyet askerinin cephedeki ortalama yaşam süresi 24 saatti; şehir düşmedi ve Alman 6. Ordusu'nun tamamı yok oldu.
+- Stalingrad'da yeni gelen bir Sovyet askerinin ömrünün 24 saat olduğu anlatılır; rakam tartışmalı, kayıpların korkunçluğu değil. Sonunda şehir düşmedi ve Alman 6. Ordusu'nun tamamı yok oldu.
 
 **📖 Derinleşmek için:**
 John Keegan – *Savaş Tarihi* • Antony Beevor – *Stalingrad*, *II. Dünya Savaşı* • Sun Tzu – *Savaş Sanatı* • Tim Marshall – *Coğrafya Mahkumları* (jeopolitiğe en iyi giriş)
@@ -586,7 +586,7 @@ John Keegan – *Savaş Tarihi* • Antony Beevor – *Stalingrad*, *II. Dünya 
 **Neden önemli?** Bazı olaylar tek başına tarihin akışını büktü. Bunların hikâyesini bilmek, "tesadüf mü kader mi, birey mi yapı mı?" tartışmalarında söz sahibi yapar.
 
 **Temel kavramlar ve olaylar:**
-- **Matbaa (Gutenberg, ~1450):** 50 yıl içinde kitap fiyatı ~300 kat düştü; Reform ve Bilim Devrimi ancak matbaayla mümkün oldu
+- **Matbaa (Gutenberg, ~1450):** 50 yıl içinde kitap fiyatı yaklaşık üçte iki düştü; Reform ve Bilim Devrimi ancak matbaayla mümkün oldu
 - **Colomb Değişimi (1492 sonrası):** Patates, domates, mısır Avrupa'ya; at, buğday, şeker ve *hastalıklar* Amerika'ya — Amerikan yerlilerinin ~%90'ı savaşla değil mikropla öldü
 - **Endüstri Devrimi (1760–1840):** Buhar makinesi; insanlık tarihinde ilk kez sürekli ekonomik büyüme; şehirleşme patlaması
 - **Çernobil (1986):** Nükleer güvenlik algısını ve SSCB'nin çöküşünü hızlandıran gece
@@ -601,7 +601,7 @@ John Keegan – *Savaş Tarihi* • Antony Beevor – *Stalingrad*, *II. Dünya 
 - Berlin Duvarı'nın yıkıldığı gece aslında bir yanlış anlaşılmaydı: DDR yetkilisi Schabowski, ertesi gün yürürlüğe girecek vize kolaylığını canlı yayında "derhal geçerli" diye açıkladı; on binler duvara koştu ve kimse ateş açma emri veremedi.
 - 1983'te Sovyet subayı Stanislav Petrov, nükleer saldırı alarmını "sistem hatası" diye raporlayarak karşılık verilmesini engelledi — alarm gerçekten hatalıydı. Dünya belki de tek bir insanın kararıyla kurtuldu (detay 25 yıl gizli kaldı).
 - Colomb Değişimi olmasaydı İtalyan mutfağında domates, İrlanda'da patates, Tayland'da acı biber olmazdı. "Geleneksel" sandığımız mutfakların çoğu 500 yıldan genç.
-- 536 yılındaki volkanik kış ("tarihin en kötü yılı" denir): İzlanda'daki bir patlama güneşi 18 ay kararttı, ekinler Çin'den Avrupa'ya her yerde çürüdü, ardından Justinyen Veba'sı geldi.
+- 536 yılındaki volkanik kış ("tarihin en kötü yılı" denir): büyük bir yanardağ patlaması (yeri tartışmalı, İzlanda adaylardan biri) güneşi aylarca soldurdu, ekinler Çin'den Avrupa'ya her yerde çürüdü, ardından Justinyen Veba'sı geldi.
 - 1908 Tunguska patlaması: Sibirya'ya düşen göktaşı 2000 km² ormanı dümdüz etti; şehre düşse tarih değişirdi. Şans eseri dünyanın en ıssız yerlerinden birine düştü.
 - 1815 Tambora patlaması, 1816'yı "yazsız yıl" yaptı; İsviçre'de kırda mahsur kalan Mary Shelley sıkıntıdan *Frankenstein*'ı yazdı. Yani Frankenstein bir volkanın torunudur.
 
@@ -762,7 +762,7 @@ Carl Sagan – *Kozmos* (kitap + dizi) • Stephen Hawking – *Zamanın Kısa T
 **Neden önemli?** Bilimin hâlâ cevaplayamadığı büyük sorular, entelektüel sohbetin en verimli toprağıdır: herkesin bir fikri vardır ve kimse kesin bilmiyordur — mükemmel sohbet.
 
 **Temel kavramlar (çözülmemiş sorular):**
-- **Karanlık madde:** Galaksiler görünen kütleyle açıklanamayacak kadar hızlı dönüyor; görünmeyen bir şey onları tutuyor. Adaylar: WIMP parçacıkları, MOND teorisi. Henüz doğrudan tespit yok.
+- **Karanlık madde:** Galaksiler görünen kütleyle açıklanamayacak kadar hızlı dönüyor; görünmeyen bir şey onları tutuyor. Adaylardan biri WIMP parçacıkları; MOND ise karanlık maddeye gerek duymayan rakip teori. Henüz doğrudan tespit yok.
 - **Karanlık enerji:** Evrenin genişlemesi *hızlanıyor* (1998 keşfi, 2011 Nobel); nedeni bilinmiyor — "kozmolojik sabit" mi, dinamik bir alan mı?
 - **Büyük Patlama'dan önce?:** Soru anlamlı mı (zaman orada mı başladı?), kuantum dalgalanması mı, çoklu evren mi?
 - **Schrödinger'in kedisi ve ölçüm problemi:** Kuantum dünyasında "gözlem" gerçekliği mi belirliyor? Kopenhag yorumu vs. çoklu dünyalar yorumu (Everett)
@@ -810,7 +810,7 @@ Brian Greene – *Evrenin Zarif Dokusu*, *Gizli Gerçeklik* • Carlo Rovelli �
 **🔥 Sohbet Kozu:**
 - *1984* ile *Cesur Yeni Dünya* karşılaştırması meşhurdur: Orwell "kitap yasaklanır" der, Huxley "kitap okumak isteyen kalmaz" der; Orwell acıyla, Huxley zevkle köleleştirir. Neil Postman'ın bu kıyası televizyon/internet çağı tartışmalarının klasiğidir.
 - Kafka, eserlerinin yakılmasını vasiyet etti; dostu Max Brod vasiyete ihanet edip yayımladı — edebiyat tarihi bir "ihanet"e borçludur Kafka'yı.
-- *Tutunamayanlar* (1972) Türkçede modernist romanın zirvesi sayılır ama Oğuz Atay hayatında ilgi görmedi; ünü ölümünden sonra patladı. "Tutunamayan" kelimesi Türkçeye onunla yerleşti.
+- *Tutunamayanlar* (1972) Türkçede modernist romanın zirvesi sayılır ama Oğuz Atay, TRT Roman Ödülü'ne rağmen hayattayken geniş okura ulaşamadı; asıl ünü ölümünden sonra geldi. "Tutunamayan" kelimesi Türkçeye onunla yerleşti.
 - García Márquez *Yüzyıllık Yalnızlık*'ın ilk cümlesini ("Albay Aureliano Buendía, yıllar sonra idam mangasının karşısına dikildiğinde...") yazmak için yıllarca bekledi; bu cümle, geçmiş-şimdi-geleceği tek satırda birleştirmesiyle ders kitaplarına girdi.
 - Shakespeare İngilizceye ~1700 kelime ve deyim kattı (veya ilk yazılı kaydıdır): "break the ice", "wild goose chase", "heart of gold"...
 
@@ -830,12 +830,12 @@ Italo Calvino – *Neden Klasikleri Okumalıyız?* • Azar Nafisi – *Tahran'd
 - **Baudelaire (1821–1867):** *Kötülük Çiçekleri* — modern şiirin başlangıcı sayılır; yayımlandığında ahlaka aykırılıktan dava edildi
 - **Rimbaud (1854–1891):** Bütün şiirini 21 yaşına kadar yazdı, sonra silah ticaretine gitti
 - **Pablo Neruda (1904–1973):** Şili'li aşk ve direniş şairi; Nobel 1971
-- **Rumi/Mevlana (1207–1273):** Batı'da en çok okunan şairlerden (çoğu zaman aracı çevirilerle); "Gel, kim olursan ol gel"
+- **Rumi/Mevlana (1207–1273):** Batı'da en çok okunan şairlerden (çoğu zaman aracı çevirilerle); ona atfedilen "Gel, ne olursan ol yine gel" dizeleri ise büyük ihtimalle onun değil, genelde Ebu Said-i Ebu'l-Hayr'a bağlanır
 - **Omar Hayyam (1048–1131):** *Rubailer* — FitzGerald'ın serbest İngilizce çevirisiyle dünya çapında ünlendi; astronom ve matematikçiydi aynı zamanda
 - **Pessoa (1888–1935):** Portekiz; kendine "heteronimler" (farklı biyografili hayali şair kimlikleri) yarattı — edebiyatın en tuhaf zihni
 
 **Türk şiiri:**
-- **Yunus Emre (13–14. yy):** Sade dille tasavvuf; "Bölüşürsek tok oluruz, bölünürsek yok oluruz" damarı
+- **Yunus Emre (13–14. yy):** Sade dille tasavvuf; "Sevelim, sevilelim, dünya kimseye kalmaz" damarı
 - **Fuzuli (1483–1556):** *Leyla vü Mecnun*; "Aşk imiş her ne var âlemde"
 - **Karacaoğlan (17. yy):** Halk şiirinin güzellemecisi
 - **Nâzım Hikmet (1902–1963):** Serbest ölçüyü Türkçeye yerleştirdi; ömrünün büyük kısmı hapiste/sürgünde; "Yaşamak bir ağaç gibi tek ve hür ve bir orman gibi kardeşçesine"
@@ -853,7 +853,7 @@ Italo Calvino – *Neden Klasikleri Okumalıyız?* • Azar Nafisi – *Tahran'd
 - Cemal Süreya'nın üniversitede iddiaya girip ödünç aldığı parayı ödeyemeyince soyadındaki bir 'y'yi sildiği ("Süreyya"dan "Süreya"ya) anlatılır — edebiyat dedikodusunun en sevilenlerinden.
 
 **📖 Derinleşmek için:**
-Dünya: Dante – *İlahi Komedya* (Rekât Tekinsoy çev.), Neruda – *Yirmi Aşk Şiiri ve Bir Umutsuz Şarkı* • Türk: *Yunus Emre Divanı*, Nâzım Hikmet – *Şiirler*, Cemal Süreya – *Üvercinka*
+Dünya: Dante – *İlahi Komedya* (Rekin Teksoy çev.), Neruda – *Yirmi Aşk Şiiri ve Bir Umutsuz Şarkı* • Türk: *Yunus Emre Divanı*, Nâzım Hikmet – *Şiirler*, Cemal Süreya – *Üvercinka*
 
 ---
 
@@ -1016,7 +1016,7 @@ Başlangıç film listesi: *Baba* (1972), *Rashomon* (1950), *Yedinci Mühür* (
 - Beatles'ın *Abbey Road* kapağındaki yaya geçidi dünyanın en çok fotoğraflanan kaldırımı oldu; "Paul öldü" komplo teorisinin "kanıt"ları bu kapakta aranır (çıplak ayak = tabut geleneği denir).
 
 **📖 Derinleşmek için:**
-Howard Goodall – *The Story of Music* (kitap + belgesel) • David Byrne – *How Music Works* • Murat Meriç – *100 Albümde Türkiye* (podcast) • Belgesel: *Jazz* (Ken Burns)
+Howard Goodall – *The Story of Music* (kitap + belgesel) • David Byrne – *How Music Works* • Murat Meriç – *100 Şarkıda Memleket Tarihi* • Belgesel: *Jazz* (Ken Burns)
 
 ---
 
@@ -1149,7 +1149,7 @@ Resmî kaynak: NARA Blue Book arşivi + AARO raporları (aaro.mil) • Leslie Ke
 - **Mikro-gerçeklikler:** Birleşik Krallık ≠ İngiltere ≠ Büyük Britanya; Hollanda ≠ (resmen) Hollanda'nın tamamı değil "Nederland", Hollanda iki eyalettir
 - **Ülke başına zihin kancası (örnekler):**
   - **Japonya:** Gelişmişlik + gelenek dengesinin laboratuvarı; "gaman" (dayanıklılık) kültürü; dünyanın en yaşlı nüfusu
-  - **İsviçre:** 1815'ten beri tarafsız; doğrudan demokrasi (yılda birkaç kez referandum); her erkek asker, cephane evde durur
+  - **İsviçre:** 1815'ten beri tarafsız; doğrudan demokrasi (yılda birkaç kez referandum); erkekler için zorunlu askerlik; silah evde tutulabilir, cephanenin evde durması 2007'de kaldırıldı
   - **Singapur:** 60 yılda bataklıktan finans merkezine; Lee Kuan Yew modeli; sakız yasağı
   - **Butan:** GSYH yerine "Gayrisafi Ulusal Mutluluk" ölçer
   - **İzlanda:** Kitap başkenti (her 10 kişiden 1'i kitap yayımlar), parlamentosu (Althing, MS 930) dünyanın en eskisi
@@ -1164,10 +1164,10 @@ Resmî kaynak: NARA Blue Book arşivi + AARO raporları (aaro.mil) • Leslie Ke
 
 **🔥 Sohbet Kozu:**
 - Kanada ile Danimarka 2022'ye kadar Hans Adası için "viski savaşı" yürüttü: Askerler adaya çıkıp bayrak dikip karşı tarafa içki bırakıyordu. Tarihin en kibar sınır ihtilafı, 2022'de adayı bölüşerek çözüldü.
-- Fransa hâlâ sömürge döneminden kalma adalar sayesinde dünyanın en büyük münhasır ekonomik bölgesine (deniz yetki alanı) sahip ülkesi — evet, ABD'den bile büyük.
+- Fransa hâlâ sömürge döneminden kalma adalar sayesinde dünyanın en büyük deniz yetki alanlarından birine sahip: ABD ile ilk sırayı paylaşır, hangisinin önde olduğu hesaba göre değişir.
 - Nauru bir zamanlar kişi başına gelirde dünya zirvesindeydi (fosfat madeni = kuş gübresi); kaynak bitince ada ekonomisi çöktü. "Kaynak laneti"nin ders kitabı örneği.
 - Lihtenştayn'da son askeri seferde 80 asker gidip 81 döndü — İtalyan bir dost edinip getirmişlerdi (rivayet güçlü, belge zayıf ama hikâye güzel).
-- Etiyopya'da 13 aylı takvim kullanılır ve yılbaşı Eylül'dedir; ülke şu an ~2017'yi yaşamaktadır (miladiye göre).
+- Etiyopya'da 13 aylı takvim kullanılır ve yılbaşı Eylül'dedir; ülke miladi takvimin 7-8 yıl gerisindedir: Eylül 2026'da 2019'a girdiler.
 - Bangladeş'te yeşil sahada oynanan kriket milli meseledir; ama asıl ilginçlik: Ülke, deniz seviyesinin yükselmesinden en çok etkilenecek ülke — iklim göçlerinin gelecekteki başkenti deniyor.
 
 **📖 Derinleşmek için:**
@@ -1210,7 +1210,7 @@ Studs Terkel – *Working* (mesleklerin sözlü tarihi) • David Graeber – *B
 - **Norman Borlaug (1914–2009):** Yeşil Devrim'in babası; geliştirdiği buğday türleriyle ~1 milyar insanın açlıktan kurtulmasına katkı sağladı — "tarihin en çok hayat kurtaran insanı" denir, Nobel Barış 1970
 - **İbn-i Heysem (965–1040):** Optiğin babası; deney temelli bilimsel yöntemin öncüsü; *Kitabü'l-Menazır*
 - **Harezmi (~780–850):** Cebir ve algoritma (bkz. Medeniyetler bölümü)
-- **Mary Anning (1797–1847):** İngiliz fosil avcısı; deniz sürüngenlerini bulup paleontolojiyi kuranlardan; erkek bilim çevreleri adını anmadı
+- **Mary Anning (1799–1847):** İngiliz fosil avcısı; deniz sürüngenlerini bulup paleontolojiyi kuranlardan; erkek bilim çevreleri adını anmadı
 - **Ignaz Semmelweis (1818–1865):** "Doktorlar, elinizi yıkayın" dediği için dışlandı, akıl hastanesinde öldü; ölümünden sonra haklı çıktı — "Semmelweis refleksi" terimi, yeni kanıta otomatik direnci anlatır
 - **Hedy Lamarr (1914–2000):** Hollywood yıldızı *ve* frekans atlamalı iletişimin patent sahibi — Wi-Fi ve Bluetooth'un atası
 - **Claude Shannon (1916–2001):** Bilgi teorisi; "her iletişim bitlere indirgenebilir" — dijital çağın mimarı
@@ -1226,7 +1226,7 @@ Studs Terkel – *Working* (mesleklerin sözlü tarihi) • David Graeber – *B
 - Hedy Lamarr, "dünyanın en güzel kadını" ilan edilen film yıldızıyken, II. Dünya Savaşı'nda torpidoların uzaktan kumandası için frekans atlamalı sistemin patentini aldı (1942). Teknoloji 1962'de Küba krizinde kullanıldı, bugün her telefonda var. "Beyinleri güzelliklerinden daha değerli" sözü onun.
 - Vasili Arkhipov'un hikâyesi: Küba krizinin en sıcak gününde, derinlikte ABD'nin ikaz bombaları attığını sanan Sovyet denizaltı komutanı nükleer torpido ateşlemek istedi; prosedür üç onay isterdi, ikisi "evet" dedi, Arkhipov "hayır" dedi. Dünya bu "hayır"la döndü.
 - Norman Borlaug Meksika tarlalarında cüce buğday geliştirirken hesap yapmıştı: "Her gün milyonlarca insan açlıktan ölüyor; savaşı tarlada veririm." Nobel konuşmasında "açlıkla barış yan yana olamaz" dedi.
-- Cahit Arf'ın adı matematikte "Arf değişmezi" olarak yaşar; "matematik zaten var olan şeyleri keşfetmektir" görüşüyle bilinir. Türk lirasında yer alan tek bilim insanıdır.
+- Cahit Arf'ın adı matematikte "Arf değişmezi" olarak yaşar; "matematik zaten var olan şeyleri keşfetmektir" görüşüyle bilinir. 10 liranın arkasındaki yüzdür; 5 lirada da bilim tarihçisi Aydın Sayılı var.
 
 **📖 Derinleşmek için:**
 Bill Bryson – *A Short History of Nearly Everything* (az bilinen bilim insanlarıyla dolu) • *Hidden Figures* (film) • Alexander von Humboldt biyografileri (doğa biliminin unutulmuş devi) • YouTube: *Veritasium*'un "forgotten scientists" videoları
@@ -1247,15 +1247,15 @@ Bill Bryson – *A Short History of Nearly Everything* (az bilinen bilim insanla
 - **Dil:** Dünyada ~7000 dil; her iki haftada bir dil ölüyor; en çok konuşulanlar: Çince (anadil), İngilizce (toplam), İspanyolca, Hintçe, Arapça; Türkçe ~85 milyon
 - **Nüfus:** 8+ milyar; dünya nüfusunun yarısı 7 ülkede (Hindistan, Çin, ABD, Endonezya, Pakistan, Nijerya, Brezilya); Hindistan 2023'te Çin'i geçti
 - **Enerji:** Petrol → elektrik çağı; yenilenebilirlerin maliyet eğrisi; nükleer tartışması
-- **Takvim/zaman trivia:** Artık yıl neden var? (365,2422 gün); Şubat neden 28 çeker? (Roma takviminin mirası — Ağustos, Augustus için 31'e tamamlandı ve fark Şubat'tan kesildi)
+- **Takvim/zaman trivia:** Artık yıl neden var? (365,2422 gün); Şubat neden 28 çeker? (Roma takviminin mirası; Augustus'un Ağustos'u uzatmak için Şubat'tan gün aldığı hikâyesi ise efsane)
 
 **🔥 Sohbet Kozu:**
 - Nobel Ödülleri, Alfred Nobel'in dinamitle zengin olmasına "ölüm taciri" denmesinden duyduğu rahatsızlıktan doğdu: Fransız bir gazete 1888'de kardeşini onunla karıştırıp "Ölüm taciri öldü" manşeti attı. Nobel kendi ölüm ilanını okudu ve mirasını ödüle bağışladı.
 - Nil mi Amazon mu? Amazon debide açık ara birinci (saniyede ~209.000 m³ — diğer büyük nehirlerin toplamına yakın); "en uzun" tartışması kaynak tanımına bağlı.
 - Satrançta 1997'de IBM'in Deep Blue'su dünya şampiyonu Kasparov'u yendiğinde "insanlığın son kalesi düştü" denmişti; 20 yıl sonra Go'da AlphaGo da aynısını yaptı (2016, Lee Sedol'e karşı).
 - Dünyadaki tavuk sayısı (~33 milyar) insanın 4 katı; biyokütlece evcil hayvanlar+insanlar, kara memelilerinin %96'sı — vahşi memeliler sadece %4.
-- Oxford Üniversitesi Aztek İmparatorluğu'ndan yaşlı; Makbule hanım değil, Machu Picchu, Oxford'dan ~250 yıl sonra kuruldu.
-- Kleopatra (tekrar edelim, klasikleşti): Piramitlere bizden uzak. Ve son ek: Salyangozlar yıllarca uyuyabilir; ama ondan da etkilisi — insanlık, Ay'a gitmeyi piramitlerden *sonra* değil, piramitlere Kleopatra'dan daha yakın bir dönemde başardı. Tarih ölçeği kafamızı hep yanıltır.
+- Oxford Üniversitesi Aztek İmparatorluğu'ndan yaşlı; Makbule hanım değil, Machu Picchu, Oxford'dan yaklaşık 350 yıl sonra kuruldu.
+- Kleopatra (tekrar edelim, klasikleşti): Piramitlere bizden uzak. Ve son ek: Salyangozlar yıllarca uyuyabilir; ama ondan da etkilisi — Kleopatra, piramitlerin yapılışından çok insanlığın Ay'a gidişine yakın bir zamanda yaşadı. Tarih ölçeği kafamızı hep yanıltır.
 
 **📖 Derinleşmek için:**
 *Guinness Rekorlar Kitabı* geleneği • Randall Munroe – *What If?* ve *Thing Explainer* • Harari – *Sapiens* • Podcast: *No Such Thing As A Fish*, Türkçe: *Kağıt Kalem* tarzı bilgi podcastleri
@@ -1295,7 +1295,7 @@ Bill Bryson – *A Short History of Nearly Everything* (az bilinen bilim insanla
 - Sokratik kalkan: Safsata yapan karşısında "Yani diyorsun ki... (saman adamı netleştir) — bunu mu kastediyorsun?" demek, kavga çıkarmadan tartışmayı kazandırır.
 
 **📖 Derinleşmek için:**
-Daniel Kahneman – *Hızlı ve Yavaş Düşünme* • Ali Almazova karşılığı: *Kısa Mantık Kılavuzu* tarzı kitaplar • Site: yourlogicalfallacyis.com (poster gibi özet) • David McRaney – *You Are Not So Smart*
+Daniel Kahneman – *Hızlı ve Yavaş Düşünme* • Site: yourlogicalfallacyis.com (poster gibi özet) • David McRaney – *You Are Not So Smart*
 
 ---
 
@@ -1388,7 +1388,7 @@ Simon Singh – *Kod Kitabı* (The Code Book — alanın en iyi popüler tarihi)
 
 **Temel kavramlar:**
 - **Kilometre taşları:** Matbaa (1450) → buhar makinesi (1760'lar) → telgraf (1844) → telefon (1876) → ampul/elektrik şebekesi → radyo → TV → transistör (1947 — her şeyin atası) → entegre devre (1958) → ARPANET (1969) → PC (70'ler) → WWW (1989, Berners-Lee — patenti hiç almadı, açık bıraktı) → akıllı telefon (2007 iPhone) → derin öğrenme patlaması (2012, AlexNet)
-- **Moore yasası:** Çipteki transistör sayısının ~2 yılda ikiye katlanması gözlemi (1965); fiziksel sınırlarına yaklaşıyor
+- **Moore yasası:** Çipteki transistör sayısının düzenli olarak ikiye katlanması gözlemi (1965'te her yıl, 1975'teki düzeltmeyle ~2 yılda bir); fiziksel sınırlarına yaklaşıyor
 - **YZ tarihi iki dalga + iki kış:** 1956 Dartmouth konferansı ("yapay zekâ" terimi) → sembolik YZ → 70'ler kışı → uzman sistemler → 90'lar kışı → makine öğrenmesi → 2012 derin öğrenme devrimi → 2017 "Attention is all you need" (transformer) → 2022 ChatGPT ile kitleselleşme
 - **Turing testi (1950):** "Makineler düşünebilir mi?" sorusunu operasyonel hale getirme çabası; "Çin odası" karşı argümanı (Searle): Kuralları uygulamak, anlamak mıdır?
 - **Önemli kavramlar:** Algoritma, büyük veri, sinir ağı, eğitim verisi, "halüsinasyon" (LLM'lerin uydurması), hizalama problemi (alignment), AGI tartışması
@@ -1451,7 +1451,7 @@ Sam Wineburg – *Why Learn History* • Carl Bergstrom & Jevin West – *Callin
 
 **🔥 Sohbet Kozu:**
 - Homo sapiens tarihte hiç yalnız olmadı: 50 bin yıl önce yeryüzünde en az 4 insan türü birden yaşıyordu (sapiens, Neandertal, Denisova, Flores "hobbit"i). Şimdi tekiliz — bu aslında istisna.
-- "Flores hobbiti" (Homo floresiensis): Endonezya'da 1 metre boyunda, yeni ölmüş insan türü bulundu (2003) — 60 bin yıl öncesine kadar adada yaşamıştı. Ejderha efsanelerine konu olan Komodo ile aynı adayı paylaştılar.
+- "Flores hobbiti" (Homo floresiensis): Endonezya'da 1 metre boyunda, soyu tükenmiş bir insan türü bulundu (2003) — yaklaşık 50-60 bin yıl öncesine kadar adada yaşamıştı. Ejderha efsanelerine konu olan Komodo ile aynı adayı paylaştılar.
 - Potlatch: Pasifik kıyısı Kızılderililerinde statü, servet *biriktirerek* değil görkemli ziyafetlerde *dağıtarak/yok ederek* kazanılırdı; Kanada bunu uzun süre yasakladı. "Zenginlik = elinde tutmak" fikri evrensel değilmiş.
 - Margaret Mead–Derek Freeman kavgası: Mead 1920'lerde "Samoalılar ergenliği sakin geçiriyor, demek ki fırtına kültürel" dedi; Freeman 80'lerde "yanılmış, gençler ona şaka yapmış" dedi. Bilim tarihinin en meşhur düellosu — ders: saha verisi de insana bağlıdır.
 - Pirahã (Amazon): Sayı kelimesi olmayan, "birkaç/çok" ayrımıyla yaşayan halk; dilbilimci Daniel Everett, dillerinde özyinelemeli yapı olmadığını iddia edince Chomsky'ci dilbilimle kavga çıktı. Dilin düşünceyi şekillendirmesi (Sapir-Whorf) tartışmasının en uç vakası.
