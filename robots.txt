@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gurkanzeki.github.io/sitemap.xml
+Sitemap: https://mehmetzekigurkan.com/sitemap.xml
