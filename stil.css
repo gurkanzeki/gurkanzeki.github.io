@@ -127,6 +127,13 @@ footer a { color: #e8dcbc; } footer a:hover { color: #f3c069; }
   .videolar img, .podcast img { border-width: 7px; }
 }
 
+/* Dar telefon: ad tek satırda kalır, yazı çatının üstünde biter */
+@media (max-width: 480px) {
+  .kapak { height: clamp(690px, 100svh, 1100px); }
+  .soyle { padding-top: 6.7rem; }
+  .kapak h1 { font-size: min(3.2rem, 14.2vw); }
+}
+
 /* Hareket: kapı bir kez açılır; gerisi kaydırmaya ve dokunuşa cevap verir */
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto; }
