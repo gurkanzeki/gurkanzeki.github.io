@@ -107,6 +107,22 @@ th, td { text-align: left; vertical-align: top; padding: .5em 1em .5em 0; border
 .komsu { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.2rem 2rem; margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--altin); }
 .komsu span { display: block; color: var(--soluk); }
 
+/* İletişim: mesaj formu ve mektup kartı */
+.iletisim { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: start; }
+.mesaj { display: grid; }
+.mesaj label { margin-bottom: .3rem; }
+.mesaj input, .mesaj textarea { box-sizing: border-box; width: 100%; margin-bottom: 1.2rem; padding: .6rem .8rem; font: inherit; color: var(--murekkep); background: #f4ead0; border: 1px solid var(--altin); border-radius: 0; }
+.mesaj textarea { resize: vertical; }
+.mesaj .bal { display: none; }
+.mesaj button { justify-self: start; min-height: 44px; padding: .6rem 1.6rem; font: inherit; font-weight: 500; color: #f6ead0; background: var(--lal); border: 0; border-radius: 0; cursor: pointer; transition: background-color .2s; }
+.mesaj button:hover { background: #6a2c22; }
+.mesaj p { margin: 1rem 0 0; color: var(--soluk); }
+.mektup { padding: 2rem; background: #f4ead0; box-shadow: 0 10px 22px #0005; rotate: 1.2deg; }
+.mektup h3, .sosyal { font: 500 1.4em/1.25 var(--kitap); margin: 0 0 .5rem; }
+.mektup p { margin: 0 0 1rem; }
+.mektup a { overflow-wrap: anywhere; }
+.sosyal { margin-top: 3.5rem; }
+
 footer { --z: #162735; display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 2rem; padding-block: 1.6rem 2.4rem; }
 footer a { color: #e8dcbc; } footer a:hover { color: #f3c069; }
 .atla { position: absolute; left: -999px; }
@@ -121,6 +137,7 @@ footer a { color: #e8dcbc; } footer a:hover { color: #f3c069; }
   .yirtik { height: 34px; width: 1100px; } section, .ara main, footer { overflow-x: clip; }
   .liste li, .podcast { grid-template-columns: 1fr; }
   .liste time { grid-column: 1; grid-row: auto; }
+  .iletisim { grid-template-columns: minmax(0, 1fr); gap: 2.4rem; }
   .videolar { grid-template-columns: 1fr 1fr; gap: 2.6rem 1.3rem; align-items: center; }
   .videolar a:nth-child(n) { grid-column: 1 / 3; }
   .videolar a.dikey { grid-column: auto; } .videolar a:nth-child(3) { grid-row: 2; } .videolar a:nth-child(2) { grid-row: 2; }
